@@ -1,0 +1,6 @@
+{
+  "name": "Global Counters",
+  "description": "Two simple global counters with funny spinning text animations synced for everyone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
