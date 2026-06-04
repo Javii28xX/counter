@@ -1,0 +1,6 @@
+{
+  "name": "Overengineered Counters",
+  "description": "Una app absurdamente compleja que solo sirve para dos simples contadores, junto con config para Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
